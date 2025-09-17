@@ -1,0 +1,329 @@
+  *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+         }
+        /* Update the CSS for your container and image */
+body{
+  margin: 0;
+  padding: 0;
+  background-image: url(bg1.png);
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+#cart-icon-container {
+            /* Positions the container relative to the viewport so it stays in the same spot */
+            position: fixed;
+            top: 34px;
+            right: 50px;
+            font-size: 2rem;
+            z-index: 1000;
+            cursor: pointer;
+            color: black;
+            transition: transform 0.3s ease;
+        }
+        #cart-icon-container:hover {
+            transform: scale(1.1);
+        }
+        #cart-item-count {
+            /* Uses absolute positioning to place the number on top of the cart icon */
+            position: absolute;
+            top: -10px;
+            right: -10px;
+            
+            /* Removes the background color, making only the number visible */
+            background-color: transparent; 
+            color: black; /* Changed color for better visibility against the page */
+            
+            font-size: 0.8rem;
+            font-weight: 700;
+            line-height: 1;
+        }
+a{
+  text-decoration: none;
+}
+.locals{
+  margin: 20px;
+}
+
+#nav,
+main {
+  position: relative; /* Keeps the content layered on top */
+  z-index: 1; /* Ensures content is on top of the image */
+}
+
+#nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  margin-left: 50px;
+  margin-right: 180px;
+}
+
+#logo {
+  width: 85px; 
+  height: auto;
+  /* border: 1px solid black; */
+  border-radius: 50%;
+  box-shadow: 10px 10px 10px grey;
+}
+#navbar-links{
+    display: flex;
+    gap: 25px;
+}
+
+#navbar-links a {
+  text-decoration: none;
+  color: black;
+  font-size: 35px;
+}
+
+#navbar-links a:hover {
+  color: #a9a92f;
+}
+
+#header,
+#bihar {
+  color: rgb(58, 56,56);
+  text-align: center;
+  font-size: 35px;
+}
+.container2{
+    padding-top:270px;
+    height: 500px;
+    width: 500px;
+    overflow: hidden;
+    text-align: center;
+    margin: auto;
+}
+#logoname{
+    display: flex;
+    align-items: center;
+}
+#logoname p{
+    font-size: 30px;
+    font-family: Georgia, 'Times New Roman', Times, serif
+}
+#detail{
+    font-size: 20px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: rgb(71, 68, 68);
+}
+.productcontainer{
+  display: flex;
+  flex-direction: column;
+  padding: 5px;
+   padding-top:270px;
+    height: 500px;
+    width: 500px;
+    overflow: hidden;
+    text-align: center;
+    margin: auto;
+}
+#heading{
+  text-align: center;
+  color: rgb(58, 56, 56);
+  font-size: 35px;
+  margin-top: 35px;
+}
+#product{
+  color: rgb(71, 68, 68);
+  font-size: 20px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.maincontainer{
+  display: flex;
+justify-content: space-around; 
+margin: 30px;
+
+/* align-content: center; */
+}
+
+.cardcontainer{
+  display: flex;
+  flex-direction: column;
+  height: 400px;
+  width: 400px;
+  align-items: center;
+
+}
+.card1:hover {
+  transform: scale(1.1);
+  transition-duration: 200ms;
+}
+/* .cardcontainer:hover .producttitle,.productfooter{
+  transform: scaleY(1.1);
+  transition-duration: 200ms;
+  
+} */
+.card1{
+  height: 300px;
+  width: 300px;
+}
+.card1 img{
+  height: 300px;
+  width: auto;
+  /* border: 1px solid black; */
+  border-radius: 15px;
+  box-shadow: 0px 10px 20px rgb(27, 27, 27) ;
+}
+
+.producttitle{
+  display: flex;
+  flex-direction: column;
+  padding-left: 35px;
+  padding-right: 40px;
+  text-align: center;
+  margin: 30px;
+}
+.rawtitle{
+  margin: 10px;
+  color: rgb(71, 68, 68);
+}
+.rawdetail{
+  font-size: 17px;
+}
+.productfooter{
+  margin: 6px;
+  display: flex;
+  /* justify-content: space-between; */
+  gap: 80px;
+  }
+  .price p{
+    font-size: 20px;
+    font-weight: 600;
+    color: rgb(71, 68, 68);
+  }
+  .ADC{
+    display: flex;
+    /* border: 1px solid black; */
+    background-color:#a9a92f60;
+    width: 130px;
+    height: 30px;
+    padding: 5px;
+    padding-left: 10px;
+    align-items: center;
+    border-radius: 5px;
+    box-shadow: 10px 10px 10px grey;
+    /* height: 20px; */
+    /* width: 20px; */
+  }
+  
+  .cart a{
+    color: rgb(102, 99, 99);
+    font-size: 20px;
+    font-weight: 600;
+  }
+  .cart a:hover{
+    color:#a9a92f;
+  }
+  .footercontainer{
+    margin: 150px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+ .form{
+  width: 700px;
+  height:250px ;
+  margin: 30px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items:center ;
+  /* border: .1px solid rgba(86, 84, 84, 0.577); */
+  border-radius: 20px;
+  background-color: #ededd670;
+  box-shadow: 0px 10px 20px rgb(27, 27, 27) ;
+  
+
+ }
+ .name, .number, .product, .Rawproduct, .quantity, .quantity2, .Edibleproduct, .submit{
+  margin: 15px;
+ }
+ .name, .number{
+  box-shadow: 5px 5px 10px black;
+ }
+
+input::placeholder{
+   text-align: center;
+ }
+input[type="text"]{
+  height: 36px;
+  width:380px;
+  background-color: #ededd6e8;
+  font-size: 20px;
+  font-weight: 700;
+  padding-left: 20px;
+}
+
+input[type="number"]{
+  height: 36px;
+  width:380px;
+  background-color: #ededd6e8;
+  font-size: 20px;
+  width: 380px;
+  box-shadow: 5px 5px 10px black;
+  text-align: center;
+  /* padding-left: 20px; */
+}
+input[type="tel"]{
+  height: 36px;
+  width:380px;
+  /* background-color: #ffffff00; */
+  background-color: #ededd6e8;
+  font-size: 20px;
+  font-weight: 700;
+  padding-left: 20px;
+
+}
+.product{
+  
+  color: rgb(58, 56, 56);
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  /* font-weight:500; */
+  /* text-align: center; */
+}
+.select{
+  text-align: center;
+  font-weight: 600;
+  font-size: 29px;
+}
+.Rawproduct{
+  text-align: center; 
+  font-weight: 500;
+  font-size: 29px;
+}
+.Enter{
+  margin: 10px;
+  font-size: 24px;
+  font-weight: 500;
+}
+.Edibleproduct{
+    text-align: center; 
+  font-weight: 500;
+  font-size: 29px;
+}
+input[type="submit"]{
+  height: 36px;
+  width:250px;
+  /* background-color: #ffffff00; */
+  background-color: #ededd6e8;
+  font-size: 20px;
+  font-weight: 600;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  box-shadow: 5px 5px 10px black; ;
+}
+input[type="submit"]:hover{
+  color: #a9a92f;
+}
+
+
+
+
+
+
+
+ 
